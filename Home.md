@@ -5,4 +5,4 @@
 2. Откройте index.html в браузере 
 
 ## Структура
-- index.html — главная страница [Содержание](About index.html)
+- index.html — главная страница ([Содержание](https://github.com/NONONOkinok/lab45/wiki/About-index.html))
